@@ -42,6 +42,7 @@ export function stageShot(game, shot, seed) {
     game.camera.x = game.player.x;
     game.camera.y = game.player.y;
     game.camera.scale = Math.min(game.canvas.width / 1150, game.canvas.height / 800);
+    game.clampCamera();
     return;
   }
 

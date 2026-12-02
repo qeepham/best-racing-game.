@@ -344,11 +344,10 @@ export class Renderer {
       }
       ctx.fillStyle = '#fff';
       ctx.font = '700 24px system-ui, sans-serif';
-      ctx.fillText(track.name, cx + cardW / 2, cy + 38);
+      ctx.fillText(track.name, cx + cardW / 2, cy + 44);
       ctx.font = '400 15px system-ui, sans-serif';
       ctx.fillStyle = '#d8d8d8';
-      ctx.fillText(track.tag, cx + cardW / 2, cy + 66);
-      ctx.fillText(track.description.split('.')[0] + '.', cx + cardW / 2, cy + 88);
+      ctx.fillText(track.tag, cx + cardW / 2, cy + 74);
       state.trackRects.push({ x: cx, y: cy, width: cardW, height: cardH });
     });
 
